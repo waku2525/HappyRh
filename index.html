@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>アンロックカラー・診断シート</title>
+    <style>
+        :root {
+            --bg-color: #fdfcfb;
+            --text-color: #4a4a4a;
+            --accent-color: #d4a373;
+        }
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+        }
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+            overflow: hidden;
+            border: 1px solid #eee;
+        }
+        /* ボトルの色を再現するグラデーション */
+        .bottle-visual {
+            height: 120px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .upper-color { height: 50%; }
+        .lower-color { height: 50%; }
+
+        .content {
+            padding: 20px;
+        }
+        .no-badge {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 10px;
+        }
+        h2 {
+            margin: 0 0 15px 0;
+            font-size: 1.25rem;
+            color: #333;
+        }
+        .happy-rehearsal {
+            background: #fff9f0;
+            border-left: 4px solid #ffb703;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        .happy-rehearsal strong {
+            color: #e67e22;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .caution {
+            font-size: 0.9rem;
+            color: #7f8c8d;
+            padding: 0 10px;
+        }
+        .caution strong {
+            color: #c0392b;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Unlock Color Therapy</h1>
+        <p>〜未来を予約するカラー診断〜</p>
+    </div>
+
+    <div class="card">
+        <div class="bottle-visual">
+            <div class="upper-color" style="background-color: #00a8e8;"></div>
+            <div class="lower-color" style="background-color: #ffc0cb;"></div>
+        </div>
+        <div class="content">
+            <span class="no-badge">№ 20</span>
+            <h2>B20 スターチャイルド</h2>
+            <div class="happy-rehearsal">
+                <strong>【Happyリハーサル】</strong>
+                過去のしがらみから解放され、純粋に楽しむ「新しい自分」に出会えています。未来へのワクワクが止まりませんね！
+            </div>
+            <p class="caution">
+                <strong>● 注意点：</strong> 過去の出来事を蒸し返して自分を責めないこと。今の幸せに意識を向けて。
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="bottle-visual">
+            <div class="upper-color" style="background-color: #0047ab;"></div>
+            <div class="lower-color" style="background-color: #800080;"></div>
+        </div>
+        <div class="content">
+            <span class="no-badge">№ 1</span>
+            <h2>B1 フィジカルレスキュー</h2>
+            <div class="happy-rehearsal">
+                <strong>【Happyリハーサル】</strong>
+                自信を持って決断を下し、周囲をリードしているあなたが見えます。新しいプロジェクトも順調に滑り出しましたね！
+            </div>
+            <p class="caution">
+                <strong>● 注意点：</strong> 猪突猛進になりがちなので、周囲への配慮を忘れずに。
+            </p>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
